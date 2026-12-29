@@ -1,0 +1,5 @@
+﻿Road,Unique_Vehicles,Average_Vehicles,Peak_Vehicles,Traffic_Density
+ROAD_1,5,0.93,3,LOW
+ROAD_2,42,6.97,9,MEDIUM
+ROAD_3,16,5.4,9,MEDIUM
+ROAD_4,0,0.0,0,LOW

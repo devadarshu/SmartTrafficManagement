@@ -1,0 +1,5 @@
+Road,Predicted_Vehicles,Predicted_Density,Green_Time_Seconds,Yellow_Time_Seconds,Red_Time_Seconds,Total_Cycle_Seconds
+ROAD_1,0,LOW,10,5,65,80
+ROAD_2,7,MEDIUM,21,5,54,80
+ROAD_3,6,MEDIUM,19,5,56,80
+ROAD_4,0,LOW,10,5,65,80

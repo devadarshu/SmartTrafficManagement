@@ -1,0 +1,5 @@
+Road,Actual_Last_Count,Predicted_Next_Count,Predicted_Density,MAE
+ROAD_1,0,0,LOW,0.169
+ROAD_2,6,7,MEDIUM,0.556
+ROAD_3,6,6,MEDIUM,0.657
+ROAD_4,0,0,LOW,0.0

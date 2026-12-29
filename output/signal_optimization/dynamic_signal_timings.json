@@ -1,0 +1,38 @@
+[
+    {
+        "Road": "ROAD_1",
+        "Predicted_Vehicles": 0,
+        "Predicted_Density": "LOW",
+        "Green_Time_Seconds": 10,
+        "Yellow_Time_Seconds": 5,
+        "Red_Time_Seconds": 65,
+        "Total_Cycle_Seconds": 80
+    },
+    {
+        "Road": "ROAD_2",
+        "Predicted_Vehicles": 7,
+        "Predicted_Density": "MEDIUM",
+        "Green_Time_Seconds": 21,
+        "Yellow_Time_Seconds": 5,
+        "Red_Time_Seconds": 54,
+        "Total_Cycle_Seconds": 80
+    },
+    {
+        "Road": "ROAD_3",
+        "Predicted_Vehicles": 6,
+        "Predicted_Density": "MEDIUM",
+        "Green_Time_Seconds": 19,
+        "Yellow_Time_Seconds": 5,
+        "Red_Time_Seconds": 56,
+        "Total_Cycle_Seconds": 80
+    },
+    {
+        "Road": "ROAD_4",
+        "Predicted_Vehicles": 0,
+        "Predicted_Density": "LOW",
+        "Green_Time_Seconds": 10,
+        "Yellow_Time_Seconds": 5,
+        "Red_Time_Seconds": 65,
+        "Total_Cycle_Seconds": 80
+    }
+]
